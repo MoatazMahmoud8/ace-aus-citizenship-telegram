@@ -5,9 +5,9 @@ Designed to be invoked once an hour by GitHub Actions cron. On every run it:
      derived from the date (so every run on the same day agrees).
   2. Exits quietly unless the current Sydney hour matches that lucky hour and
      we have not yet posted today.
-  3. Picks a random previously-unsent question and posts it to the target
-     Telegram chat as a quiz poll. Falls back to a plain text quiz message
-     if the question has options longer than the Telegram poll limit.
+  3. Picks a random previously-unsent question (only questions that fit
+     Telegram's poll limits are eligible) and posts it to the target
+     Telegram chat as a quiz poll.
   4. Updates ``state.json`` to record the post (the workflow commits it back
      to the repo).
 
@@ -45,6 +45,18 @@ POLL_EXPLANATION_LIMIT = 200
 
 def log(msg: str) -> None:
     print(f"[citizenship-bot] {msg}", flush=True)
+
+
+def env_int(name: str, default: int) -> int:
+    """Read an int env var, falling back to the default on bad input."""
+    raw = os.environ.get(name, "").strip()
+    if not raw:
+        return default
+    try:
+        return int(raw)
+    except ValueError:
+        log(f"Ignoring non-numeric {name}={raw!r}; using {default}")
+        return default
 
 
 def load_state() -> dict:
@@ -112,8 +124,10 @@ def send_quiz_poll(token: str, chat_id: str, q: dict) -> dict:
         "type": "quiz",
         "correct_option_id": q["correctAnswer"],
         "is_anonymous": True,
+        # Plain text on purpose: explanations come from the question bank
+        # unescaped, so HTML parse mode could make Telegram reject the poll
+        # whenever an explanation contains <, > or &.
         "explanation": explanation,
-        "explanation_parse_mode": "HTML",
     }
     r = requests.post(url, data=payload, timeout=30)
     r.raise_for_status()
@@ -132,8 +146,11 @@ def main() -> int:
 
     force = os.environ.get("FORCE_SEND") == "1"
     dry_run = os.environ.get("DRY_RUN") == "1"
-    start = int(os.environ.get("QUIET_HOUR_START", "9"))
-    end = int(os.environ.get("QUIET_HOUR_END", "21"))
+    start = env_int("QUIET_HOUR_START", 9)
+    end = env_int("QUIET_HOUR_END", 21)
+    if not (0 <= start <= end <= 23):
+        log(f"Invalid quiet-hour window [{start},{end}]; expected 0 <= start <= end <= 23")
+        return 2
 
     now = datetime.now(SYDNEY)
     today = now.strftime("%Y-%m-%d")

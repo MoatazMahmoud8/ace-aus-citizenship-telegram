@@ -76,8 +76,7 @@ python scripts/recall.py top 30
    ```
 
 2. **Add the bot to the Telegram group** `@ACEAUScitizenship` and promote it to
-   admin with "Post messages" permission. The same bot used by `newsbot_upload`
-   (`8631395671:AAH…XmXuk`) can be reused — Telegram bots work in unlimited
+   admin with "Post messages" permission. The same bot used by `newsbot_upload` can be reused — Telegram bots work in unlimited
    chats simultaneously.
 
 3. **Resolve the chat id** (channels and public groups accept the `@handle`):
@@ -138,3 +137,13 @@ then commit the new `questions.json`.
 | `state.json` | Tracks which questions have been sent and the last post date. |
 | `scripts/parse_questions.py` | Regenerates `questions.json` from the `.ts` files. |
 | `.github/workflows/daily-question.yml` | Hourly cron + commit-back. |
+
+## Security
+
+- The bot token and chat id are **never** stored in this repo. Production
+  reads them from GitHub Actions secrets (`TELEGRAM_BOT_TOKEN`,
+  `TELEGRAM_CHAT_ID`); local runs read them from environment variables or an
+  untracked `.env` file (covered by `.gitignore`).
+- Never paste a real token into code, docs, issues, or commit messages —
+  a token posted anywhere public must be treated as compromised and revoked
+  via BotFather (`/revoke`), then updated in the repo secrets.

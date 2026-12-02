@@ -3,9 +3,9 @@
     "id": 1,
     "question": "Which one of these is an example of Australian values?",
     "options": [
-      "Racism",
+      "Discrimination",
       "Fairness",
-      "Drinking"
+      "Selfishness"
     ],
     "correctAnswer": 1,
     "category": "australian_values",
@@ -168,7 +168,7 @@
     "id": 12,
     "question": "In Australia, where does the power of the government come from?",
     "options": [
-      "The Queen of Australia",
+      "The King of Australia",
       "The Prime Minister",
       "The Australian people"
     ],
@@ -453,7 +453,7 @@
     "id": 31,
     "question": "Which of these statements about freedom of association is correct?",
     "options": [
-      "Individuals can be compelled to join certain religious organisation",
+      "Individuals can be compelled to join certain religious organisations",
       "Australians can gather freely with others",
       "Australians cannot protest against a government action"
     ],
@@ -484,7 +484,7 @@
     "question": "What is Australia's official national religion?",
     "options": [
       "Christian",
-      "None",
+      "Australia has no official national religion",
       "Protestant"
     ],
     "correctAnswer": 1,
@@ -675,21 +675,6 @@
     "recallCount": 0
   },
   {
-    "id": 46,
-    "question": "In Australia, why is a woman able to apply for any university?",
-    "options": [
-      "Because her father approves it",
-      "Because both men and women have equal access to education",
-      "Because she is from Europe"
-    ],
-    "correctAnswer": 1,
-    "category": "australian_values",
-    "isValuesQuestion": true,
-    "explanation": "Both men and women have equal access to education in Australia, regardless of any other factors.",
-    "source": "Our Common Bond - Australian Values",
-    "recallCount": 0
-  },
-  {
     "id": 47,
     "question": "Which of these statements about equality of men and women in Australia is correct?",
     "options": [
@@ -703,21 +688,6 @@
     "explanation": "Gender equality means men and women should have equal opportunity to pursue their goals and interests.",
     "source": "Our Common Bond - Australian Values",
     "recallCount": 1
-  },
-  {
-    "id": 48,
-    "question": "Which of these statements about equality of men and women in Australia is correct?",
-    "options": [
-      "It is legal to discriminate against a person because of their gender",
-      "Men and women are treated equally in courts of law",
-      "A woman cannot get a job ahead of a man, even if she has better qualifications and skills"
-    ],
-    "correctAnswer": 1,
-    "category": "australian_values",
-    "isValuesQuestion": true,
-    "explanation": "Men and women are treated equally in courts of law and in all aspects of Australian society.",
-    "source": "Our Common Bond - Australian Values",
-    "recallCount": 0
   },
   {
     "id": 49,
@@ -811,7 +781,7 @@
   },
   {
     "id": 55,
-    "question": "In Australia, achievement in life should be a result of?",
+    "question": "In Australia, what should achievement in life be a result of?",
     "options": [
       "Their wealth or background",
       "Which social class they belong to",
@@ -960,21 +930,6 @@
     "recallCount": 0
   },
   {
-    "id": 65,
-    "question": "Which of these statements about mutual respect and tolerance is correct?",
-    "options": [
-      "People should not be tolerant of each other where they find that they disagree",
-      "The lawful actions of the police should be supported",
-      "Racism has a certain place in Australia"
-    ],
-    "correctAnswer": 1,
-    "category": "australian_values",
-    "isValuesQuestion": true,
-    "explanation": "Supporting the lawful actions of the police is part of mutual respect and maintaining social order.",
-    "source": "Our Common Bond - Australian Values",
-    "recallCount": 0
-  },
-  {
     "id": 66,
     "question": "What does it mean to value the principles of mutual respect and tolerance?",
     "options": [
@@ -1077,22 +1032,22 @@
     "isValuesQuestion": true,
     "explanation": "The spirit of mateship means helping each other in times of need, a core Australian value.",
     "source": "Our Common Bond - Australian Values",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 73,
     "question": "Which of the following is an example of mateship in Australia?",
     "options": [
-      "Taking a meal to an elderly neighbor",
+      "Taking a meal to an elderly neighbour",
       "Voting in a federal election",
       "Surfing and drinking"
     ],
     "correctAnswer": 0,
     "category": "australian_values",
     "isValuesQuestion": true,
-    "explanation": "Taking a meal to an elderly neighbor is an example of mateship — looking out for and helping others.",
+    "explanation": "Taking a meal to an elderly neighbour is an example of mateship — looking out for and helping others.",
     "source": "Our Common Bond - Australian Values",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 74,
@@ -1140,36 +1095,6 @@
     "recallCount": 0
   },
   {
-    "id": 77,
-    "question": "What is the national language of Australia?",
-    "options": [
-      "English",
-      "American",
-      "Scottish"
-    ],
-    "correctAnswer": 0,
-    "category": "australian_values",
-    "isValuesQuestion": true,
-    "explanation": "English is the national language of Australia and is valued as an important unifying element of society.",
-    "source": "Our Common Bond - Australian Values",
-    "recallCount": 0
-  },
-  {
-    "id": 78,
-    "question": "Which of these statements about the English language is correct?",
-    "options": [
-      "People living in Australia don't have to make an effort to learn English",
-      "It is not essential for economic participation and social cohesion",
-      "It is valued as an important unifying element of society"
-    ],
-    "correctAnswer": 2,
-    "category": "australian_values",
-    "isValuesQuestion": true,
-    "explanation": "English is valued as an important unifying element of Australian society.",
-    "source": "Our Common Bond - Australian Values",
-    "recallCount": 0
-  },
-  {
     "id": 79,
     "question": "Which of these statements about the English language is correct?",
     "options": [
@@ -1182,7 +1107,7 @@
     "isValuesQuestion": true,
     "explanation": "Learning English helps integrate into the community, find employment, and access education.",
     "source": "Our Common Bond - Australian Values",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 80,
@@ -1212,14 +1137,14 @@
     "isValuesQuestion": true,
     "explanation": "Yes, learning English helps with education, employment, and community integration in Australia.",
     "source": "Our Common Bond - Australian Values",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 82,
     "question": "Which of these statements about helping to keep our society safe is correct?",
     "options": [
       "If a person in Australia sees or has knowledge of a child being abused, they should talk directly to the parents and not involve the police",
-      "If people suspect their friend or neighbor may be planning to commit a serious crime, they should report this to Australian government authorities as soon as possible",
+      "If people suspect their friend or neighbour may be planning to commit a serious crime, they should report this to Australian government authorities as soon as possible",
       "Only the police has responsibilities to help protect Australian society"
     ],
     "correctAnswer": 1,
@@ -1265,7 +1190,7 @@
     "options": [
       "Stalking a person online",
       "Making racially abusive comments about a person in a public space",
-      "Sharing sexual photos or videos with consent"
+      "Sharing photos or videos with the person's consent"
     ],
     "correctAnswer": 0,
     "category": "australian_values",
@@ -1414,7 +1339,7 @@
     "question": "In the citizenship pledge, who do you pledge your loyalty to?",
     "options": [
       "The Commonwealth and its people",
-      "The Queen of Australia",
+      "The King of Australia",
       "Australia and its people"
     ],
     "correctAnswer": 2,
@@ -1467,7 +1392,7 @@
     "isValuesQuestion": false,
     "explanation": "Aboriginal and Torres Strait Islander peoples are Australia's Indigenous cultures, with deep connections to the land spanning tens of thousands of years.",
     "source": "Our Common Bond - Australia and Its People",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 105,
@@ -1482,7 +1407,7 @@
     "isValuesQuestion": false,
     "explanation": "Aboriginal and Torres Strait Islander peoples have the oldest continuous cultures and traditions in the world, dating back tens of thousands of years.",
     "source": "Our Common Bond - Australia and Its People",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 106,
@@ -1546,16 +1471,16 @@
   },
   {
     "id": 110,
-    "question": "Aboriginal and Torres Strait Islander peoples have age-old beliefs and traditions that still guide them today.",
+    "question": "Do Aboriginal and Torres Strait Islander peoples still follow their age-old beliefs and traditions today?",
     "options": [
-      "True",
-      "False",
-      "Only in some regions"
+      "Yes — they still guide their daily lives",
+      "No — they were given up long ago",
+      "Only at public ceremonies"
     ],
     "correctAnswer": 0,
     "category": "australia_and_its_people",
     "isValuesQuestion": false,
-    "explanation": "It is true that Aboriginal and Torres Strait Islander peoples have age-old beliefs and traditions that continue to guide them in their daily lives today.",
+    "explanation": "Aboriginal and Torres Strait Islander peoples have age-old beliefs and traditions that continue to guide them in their daily lives today.",
     "source": "Our Common Bond - Australia and Its People",
     "recallCount": 0
   },
@@ -1640,7 +1565,7 @@
     "options": [
       "Gold was discovered",
       "European settlement started",
-      "The colony of New South Wales was formed"
+      "Australia became a federation"
     ],
     "correctAnswer": 1,
     "category": "australia_and_its_people",
@@ -1879,7 +1804,7 @@
     "question": "What was established under the new Australian Constitution in 1901?",
     "options": [
       "Women's right to vote and right to be elected to Parliament",
-      "Australia's full powers over defense and foreign affairs",
+      "Australia's full powers over defence and foreign affairs",
       "Australia's national democratic institutions"
     ],
     "correctAnswer": 2,
@@ -1998,14 +1923,14 @@
     "id": 140,
     "question": "How many distinct Aboriginal and Torres Strait Islander languages are valued in Australia?",
     "options": [
-      "More than 100",
+      "More than 250",
       "About 20",
       "None"
     ],
     "correctAnswer": 0,
     "category": "australia_and_its_people",
     "isValuesQuestion": false,
-    "explanation": "Australia values more than 100 distinct Aboriginal and Torres Strait Islander languages, reflecting the rich cultural diversity of Indigenous peoples.",
+    "explanation": "Our Common Bond states that Aboriginal and Torres Strait Islander peoples spoke more than 250 distinct languages, reflecting the rich cultural diversity of Indigenous peoples.",
     "source": "Our Common Bond - Australia and Its People",
     "recallCount": 0
   },
@@ -2404,7 +2329,7 @@
     "question": "Which one of these is a Northern Territory icon?",
     "options": [
       "Kata Tjuta",
-      "Queens Canyon",
+      "Kings Canyon",
       "Ningaloo"
     ],
     "correctAnswer": 0,
@@ -2427,7 +2352,7 @@
     "isValuesQuestion": false,
     "explanation": "A Welcome to Country is a cultural practice performed by an Aboriginal or Torres Strait Islander custodian to welcome visitors to their traditional land.",
     "source": "Our Common Bond - Australia and Its People",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 169,
@@ -2442,7 +2367,7 @@
     "isValuesQuestion": false,
     "explanation": "A Welcome to Country was traditionally performed to ensure visitors had a safe and protected journey during their time on that land.",
     "source": "Our Common Bond - Australia and Its People",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 170,
@@ -2457,7 +2382,7 @@
     "isValuesQuestion": false,
     "explanation": "A Welcome to Country is usually the first item of proceedings to open an event, and can take various forms including speeches, dance, or smoking ceremonies.",
     "source": "Our Common Bond - Australia and Its People",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 171,
@@ -2502,7 +2427,7 @@
     "isValuesQuestion": false,
     "explanation": "A Welcome to Country is usually the first item of proceedings to open an event in Aboriginal or Torres Strait Islander cultures.",
     "source": "Our Common Bond - Australia and Its People",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 174,
@@ -2538,7 +2463,7 @@
     "id": 176,
     "question": "What do people reflect on Australia Day?",
     "options": [
-      "On the contribution of Australia's Head of State, Queen Elizabeth II",
+      "On the contribution of Australia's Head of State, King Charles III",
       "On the courage and commitment of all servicemen and women",
       "On our history, and the people who have contributed to our shared achievements"
     ],
@@ -2553,7 +2478,7 @@
     "id": 177,
     "question": "What is the biggest annual public holiday in Australia?",
     "options": [
-      "The birthday of Her Majesty Queen Elizabeth II",
+      "The birthday of His Majesty King Charles III",
       "Anzac Day",
       "Australia Day"
     ],
@@ -2585,7 +2510,7 @@
     "options": [
       "We commemorate Anzac Day",
       "We celebrate Australia Day",
-      "We celebrate the birthday of Her Majesty Queen Elizabeth II"
+      "We celebrate the birthday of His Majesty King Charles III"
     ],
     "correctAnswer": 0,
     "category": "australia_and_its_people",
@@ -2712,7 +2637,7 @@
     "isValuesQuestion": false,
     "explanation": "The Australian National Flag features the colours blue, white, and red.",
     "source": "Our Common Bond - Australia and Its People",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 188,
@@ -2727,7 +2652,7 @@
     "isValuesQuestion": false,
     "explanation": "The background colour of the Australian National Flag is blue.",
     "source": "Our Common Bond - Australia and Its People",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 189,
@@ -2748,7 +2673,7 @@
     "id": 190,
     "question": "On the Australian National Flag, what does the Union Jack represent?",
     "options": [
-      "Australia's Head of State, Queen Elizabeth II",
+      "Australia's Head of State, King Charles III",
       "The Union of States called the Commonwealth of Australia",
       "Our history of British settlement and the laws and institutions we inherited as a result"
     ],
@@ -2854,7 +2779,7 @@
     "question": "What does the top half of the Australian Aboriginal Flag represent?",
     "options": [
       "The earth",
-      "The land",
+      "The sun",
       "The Aboriginal peoples of Australia"
     ],
     "correctAnswer": 2,
@@ -3030,21 +2955,6 @@
     "recallCount": 2
   },
   {
-    "id": 209,
-    "question": "What does the Commonwealth Coat of Arms symbolise?",
-    "options": [
-      "Her Majesty Queen Elizabeth II",
-      "The Aboriginal People",
-      "The Commonwealth of Australia"
-    ],
-    "correctAnswer": 2,
-    "category": "australia_and_its_people",
-    "isValuesQuestion": false,
-    "explanation": "The Commonwealth Coat of Arms symbolises the Commonwealth of Australia as the nation's official emblem.",
-    "source": "Our Common Bond - Australia and Its People",
-    "recallCount": 0
-  },
-  {
     "id": 210,
     "question": "What does the Commonwealth Coat of Arms represent?",
     "options": [
@@ -3060,26 +2970,11 @@
     "recallCount": 0
   },
   {
-    "id": 211,
-    "question": "What does the Commonwealth Coat of Arms identify?",
-    "options": [
-      "The six states and federation",
-      "The authority and property of the Commonwealth of Australia",
-      "The role and authority of the Australian army"
-    ],
-    "correctAnswer": 1,
-    "category": "australia_and_its_people",
-    "isValuesQuestion": false,
-    "explanation": "The Commonwealth Coat of Arms identifies the authority and property of the Commonwealth of Australia.",
-    "source": "Our Common Bond - Australia and Its People",
-    "recallCount": 0
-  },
-  {
     "id": 212,
     "question": "In the Commonwealth Coat of Arms, what does the shield in the centre represent?",
     "options": [
       "Australia's army",
-      "Her Majesty Queen Elizabeth II",
+      "His Majesty King Charles III",
       "The six states and federation"
     ],
     "correctAnswer": 2,
@@ -3095,7 +2990,7 @@
     "options": [
       "Kangaroo",
       "Fox",
-      "Possum"
+      "Rabbit"
     ],
     "correctAnswer": 0,
     "category": "australia_and_its_people",
@@ -3288,7 +3183,7 @@
     "id": 301,
     "question": "What do people pledge at the citizenship ceremony?",
     "options": [
-      "Allegiance to Her Majesty Queen Elizabeth II",
+      "Allegiance to His Majesty King Charles III",
       "To share Australia's democratic beliefs and to respect its rights and liberties",
       "To be citizens of Australia"
     ],
@@ -3296,21 +3191,6 @@
     "category": "democratic_beliefs",
     "isValuesQuestion": false,
     "explanation": "At the citizenship ceremony, people pledge to share Australia's democratic beliefs and to respect its rights and liberties.",
-    "source": "Our Common Bond - Democratic Beliefs",
-    "recallCount": 0
-  },
-  {
-    "id": 302,
-    "question": "What is Australia's system of government?",
-    "options": [
-      "Parliamentary Monarchy",
-      "Republic",
-      "Parliamentary democracy"
-    ],
-    "correctAnswer": 2,
-    "category": "democratic_beliefs",
-    "isValuesQuestion": false,
-    "explanation": "Australia's system of government is a parliamentary democracy, where citizens vote for representatives to make decisions on their behalf.",
     "source": "Our Common Bond - Democratic Beliefs",
     "recallCount": 0
   },
@@ -3328,21 +3208,6 @@
     "explanation": "A parliamentary democracy is a system where citizens elect representatives to parliament to make laws and decisions on their behalf.",
     "source": "Our Common Bond - Democratic Beliefs",
     "recallCount": 2
-  },
-  {
-    "id": 304,
-    "question": "In Australia, where does the power of the government come from?",
-    "options": [
-      "The Queen of Australia",
-      "The Australian people",
-      "From the major Australian corporations"
-    ],
-    "correctAnswer": 1,
-    "category": "democratic_beliefs",
-    "isValuesQuestion": false,
-    "explanation": "In Australia, the power of the government comes from the Australian people, who elect their representatives.",
-    "source": "Our Common Bond - Democratic Beliefs",
-    "recallCount": 0
   },
   {
     "id": 305,
@@ -3371,21 +3236,6 @@
     "category": "democratic_beliefs",
     "isValuesQuestion": false,
     "explanation": "All Australians are equal under the law, regardless of their background, wealth, or position.",
-    "source": "Our Common Bond - Democratic Beliefs",
-    "recallCount": 0
-  },
-  {
-    "id": 307,
-    "question": "Who is above the law in Australia?",
-    "options": [
-      "Parliament members",
-      "The police",
-      "Nobody"
-    ],
-    "correctAnswer": 2,
-    "category": "democratic_beliefs",
-    "isValuesQuestion": false,
-    "explanation": "Nobody is above the law in Australia. The rule of law applies equally to every person.",
     "source": "Our Common Bond - Democratic Beliefs",
     "recallCount": 0
   },
@@ -3586,11 +3436,11 @@
   },
   {
     "id": 321,
-    "question": "In Australia, you must join?",
+    "question": "In Australia, are people required to join a political party or a religious group?",
     "options": [
-      "A political party",
-      "A religious group",
-      "You decide what to join or not to join"
+      "Yes — everyone must join a political party",
+      "Yes — everyone must join a religious group",
+      "No — you decide what to join or not to join"
     ],
     "correctAnswer": 2,
     "category": "democratic_beliefs",
@@ -3660,21 +3510,6 @@
     "recallCount": 0
   },
   {
-    "id": 326,
-    "question": "Which of these statements about freedom of religion is correct?",
-    "options": [
-      "Australians must follow a religion, as long as its practices obey Australian laws",
-      "Australia has an official national religion",
-      "The government and the law treat all citizens equally, whatever their religion or beliefs"
-    ],
-    "correctAnswer": 2,
-    "category": "democratic_beliefs",
-    "isValuesQuestion": false,
-    "explanation": "The government and the law treat all citizens equally, regardless of their religion or beliefs.",
-    "source": "Our Common Bond - Democratic Beliefs",
-    "recallCount": 1
-  },
-  {
     "id": 327,
     "question": "What does it mean to be a secular government?",
     "options": [
@@ -3686,21 +3521,6 @@
     "category": "democratic_beliefs",
     "isValuesQuestion": false,
     "explanation": "A secular government operates separately from churches or other religious entities, ensuring no religion has official influence over government.",
-    "source": "Our Common Bond - Democratic Beliefs",
-    "recallCount": 0
-  },
-  {
-    "id": 328,
-    "question": "What is Australia's official national religion?",
-    "options": [
-      "Christianity",
-      "Judaism",
-      "Australia has no official national religion"
-    ],
-    "correctAnswer": 2,
-    "category": "democratic_beliefs",
-    "isValuesQuestion": false,
-    "explanation": "Australia has no official national religion. The government is secular and treats all religions equally.",
     "source": "Our Common Bond - Democratic Beliefs",
     "recallCount": 0
   },
@@ -3780,21 +3600,6 @@
     "recallCount": 2
   },
   {
-    "id": 334,
-    "question": "In Australia, achievement in life should be a result of?",
-    "options": [
-      "Your wealth or background",
-      "Which social class you belong to",
-      "Your talent, work and effort"
-    ],
-    "correctAnswer": 2,
-    "category": "democratic_beliefs",
-    "isValuesQuestion": false,
-    "explanation": "In Australia, achievement in life should be a result of your talent, work, and effort rather than wealth or background.",
-    "source": "Our Common Bond - Democratic Beliefs",
-    "recallCount": 0
-  },
-  {
     "id": 335,
     "question": "What kind of society do Australians believe in?",
     "options": [
@@ -3852,7 +3657,7 @@
     "isValuesQuestion": false,
     "explanation": "Australian citizens must vote in federal and state or territory elections, and in referendums. Voting is compulsory.",
     "source": "Our Common Bond - Democratic Beliefs",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 339,
@@ -3882,7 +3687,7 @@
     "isValuesQuestion": false,
     "explanation": "Voting in federal and state or territory elections and referendums is a compulsory responsibility of Australian citizens.",
     "source": "Our Common Bond - Democratic Beliefs",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 341,
@@ -4006,16 +3811,16 @@
   },
   {
     "id": 349,
-    "question": "As a citizen, it is not compulsory to vote in federal and state or territory elections.",
+    "question": "Is it compulsory for Australian citizens aged 18 years or over to vote in federal and state or territory elections?",
     "options": [
-      "True",
-      "False",
-      "It depends on the state"
+      "Yes — voting is compulsory",
+      "No — voting is voluntary",
+      "Only in federal elections"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "category": "democratic_beliefs",
     "isValuesQuestion": false,
-    "explanation": "This statement is false. Voting is compulsory for all Australian citizens aged 18 years or over.",
+    "explanation": "Voting is compulsory for all Australian citizens aged 18 years or over in federal and state or territory elections.",
     "source": "Our Common Bond - Democratic Beliefs",
     "recallCount": 0
   },
@@ -4047,7 +3852,7 @@
     "isValuesQuestion": false,
     "explanation": "Australian citizens aged 18 years or over are required to vote in federal and state or territory elections, and in referendums.",
     "source": "Our Common Bond - Democratic Beliefs",
-    "recallCount": 0
+    "recallCount": 2
   },
   {
     "id": 352,
@@ -4190,12 +3995,12 @@
     "options": [
       "Any Australian citizen who is aged 18 years or over",
       "All Australian citizens who are aged 25 years or over",
-      "Australian citizens who are aged 18 years or over, and who are not dual citizens"
+      "Australian citizens who are aged 18 years or over and were born in Australia"
     ],
     "correctAnswer": 0,
     "category": "democratic_beliefs",
     "isValuesQuestion": false,
-    "explanation": "Any Australian citizen who is aged 18 years or over can seek election to parliament at the federal, state, or territory level.",
+    "explanation": "Australian citizens aged 18 years or over can seek election to parliament at the federal, state or territory level.",
     "source": "Our Common Bond - Democratic Beliefs",
     "recallCount": 1
   },
@@ -4230,21 +4035,6 @@
     "recallCount": 0
   },
   {
-    "id": 364,
-    "question": "Which of these statements about Australian citizenship is correct?",
-    "options": [
-      "If you travel overseas as an Australian citizen, you need a special visa to return to Australia",
-      "Australian citizens have the privilege to apply for an Australian passport",
-      "When you become an Australian citizen, you lose the right to live freely in Australia"
-    ],
-    "correctAnswer": 1,
-    "category": "democratic_beliefs",
-    "isValuesQuestion": false,
-    "explanation": "Australian citizens have the privilege to apply for an Australian passport and do not need a visa to return to Australia.",
-    "source": "Our Common Bond - Democratic Beliefs",
-    "recallCount": 0
-  },
-  {
     "id": 365,
     "question": "Which of these statements about passports is correct?",
     "options": [
@@ -4264,7 +4054,7 @@
     "question": "How is Australia represented in many countries?",
     "options": [
       "Through a military presence",
-      "Through Her Majesty Queen Elizabeth II",
+      "Through His Majesty King Charles III",
       "Through an embassy, high commission or consulate"
     ],
     "correctAnswer": 2,
@@ -4774,7 +4564,7 @@
     "question": "In Australia, who can have a say in forming the laws and policies of a government?",
     "options": [
       "Only members of parliament",
-      "Only the Queen and the Prime Minister",
+      "Only the King and the Prime Minister",
       "All Australians"
     ],
     "correctAnswer": 2,
@@ -4820,7 +4610,7 @@
     "options": [
       "Trade and transport between the colonies was expensive and slow",
       "Enforcing the law across borders was too easy",
-      "The separate colonies had strong systems of defense"
+      "The separate colonies had strong systems of defence"
     ],
     "correctAnswer": 0,
     "category": "government_and_law",
@@ -4890,25 +4680,10 @@
     "recallCount": 0
   },
   {
-    "id": 530,
-    "question": "What is the Australian Commonwealth?",
-    "options": [
-      "The name of Australia's first rugby team",
-      "The Australian Parliament",
-      "The federation of states and territories"
-    ],
-    "correctAnswer": 2,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "The Australian Commonwealth refers to the federation of states and territories.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
-  },
-  {
     "id": 531,
     "question": "What happened in Australia on 1 January 1901?",
     "options": [
-      "The birth of the Queen of Australia",
+      "The birth of the King of Australia",
       "The colonies became one independent nation",
       "Aboriginal peoples were allowed to be counted in the Census"
     ],
@@ -4935,25 +4710,10 @@
     "recallCount": 0
   },
   {
-    "id": 533,
-    "question": "What is the Commonwealth of Australia?",
-    "options": [
-      "Six separate, self-governing British colonies",
-      "A British territory",
-      "An independent nation"
-    ],
-    "correctAnswer": 2,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "The Commonwealth of Australia is an independent nation formed through federation in 1901.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
-  },
-  {
     "id": 534,
     "question": "Which one of the following was established by the Australian Constitution?",
     "options": [
-      "The Queen's day-to-day role in government",
+      "The King's day-to-day role in government",
       "The name of Australia's National rugby team",
       "The High Court of Australia"
     ],
@@ -5000,7 +4760,7 @@
     "options": [
       "It can only be changed by the Prime Minister",
       "It can only be changed through a special vote",
-      "It can only be changed by Her Majesty Queen Elizabeth II"
+      "It can only be changed by His Majesty King Charles III"
     ],
     "correctAnswer": 1,
     "category": "government_and_law",
@@ -5021,21 +4781,6 @@
     "category": "government_and_law",
     "isValuesQuestion": false,
     "explanation": "The Australian people can change the Constitution by voting in a referendum.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
-  },
-  {
-    "id": 539,
-    "question": "What is a referendum?",
-    "options": [
-      "A special vote to nominate another Prime Minister",
-      "A national demographic survey",
-      "A vote to change the Australian Constitution"
-    ],
-    "correctAnswer": 2,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "A referendum is a special vote held to change the Australian Constitution.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 0
   },
@@ -5253,7 +4998,7 @@
     "id": 554,
     "question": "What does the Executive include?",
     "options": [
-      "Australian Government ministers and Her Majesty Queen Elizabeth II",
+      "Australian Government ministers and His Majesty King Charles III",
       "The Governor-General and judges",
       "The Prime Minister, Australian government ministers and the Governor-General"
     ],
@@ -5261,21 +5006,6 @@
     "category": "government_and_law",
     "isValuesQuestion": false,
     "explanation": "The Executive includes the Prime Minister, government ministers and the Governor-General.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
-  },
-  {
-    "id": 555,
-    "question": "Which arm of government has the power to put the laws into practice?",
-    "options": [
-      "Executive",
-      "Legislative",
-      "Judicial"
-    ],
-    "correctAnswer": 0,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "The executive arm of government puts laws into practice.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 0
   },
@@ -5341,16 +5071,16 @@
   },
   {
     "id": 560,
-    "question": "Which of these statements about the Queen of Australia is correct?",
+    "question": "Which of these statements about the King of Australia is correct?",
     "options": [
-      "In Australia, the Queen does not have a day-to-day role in government",
-      "The Queen appoints the Governor-General as the Prime Minister of Australia",
-      "The Queen is the leader of the Australian Government"
+      "In Australia, the King does not have a day-to-day role in government",
+      "The King appoints the Governor-General as the Prime Minister of Australia",
+      "The King is the leader of the Australian Government"
     ],
     "correctAnswer": 0,
     "category": "government_and_law",
     "isValuesQuestion": false,
-    "explanation": "The Queen does not have a day-to-day role in Australian government; her powers are delegated to the Governor-General.",
+    "explanation": "The King does not have a day-to-day role in Australian government; his powers are delegated to the Governor-General.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 0
   },
@@ -5373,46 +5103,16 @@
     "id": 562,
     "question": "How is the Governor-General appointed?",
     "options": [
-      "The Prime Minister appoints the Governor-General, on advice from the Queen of Australia",
+      "The Prime Minister appoints the Governor-General, on advice from the King of Australia",
       "The Parliament appoints the Governor-General, on advice from the Australian Prime Minister",
-      "The Queen appoints the Governor-General as her representative in Australia, on advice from the Australian Prime Minister"
+      "The King appoints the Governor-General as his representative in Australia, on advice from the Australian Prime Minister"
     ],
     "correctAnswer": 2,
     "category": "government_and_law",
     "isValuesQuestion": false,
-    "explanation": "The Queen appoints the Governor-General on the advice of the Australian Prime Minister.",
+    "explanation": "The King appoints the Governor-General on the advice of the Australian Prime Minister.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 1
-  },
-  {
-    "id": 563,
-    "question": "In each of the states, who represents the Queen?",
-    "options": [
-      "The Governor-General",
-      "A Governor",
-      "The Premier"
-    ],
-    "correctAnswer": 1,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "In each state, a Governor represents the Queen.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
-  },
-  {
-    "id": 564,
-    "question": "What is Australia's system of government?",
-    "options": [
-      "Autocracy",
-      "Republic",
-      "Parliamentary Democracy"
-    ],
-    "correctAnswer": 2,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "Australia's system of government is a parliamentary democracy.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
   },
   {
     "id": 565,
@@ -5434,28 +5134,28 @@
     "question": "In Australia, who is the Head of State?",
     "options": [
       "The Prime Minister",
-      "The Queen of Australia",
+      "The King of Australia",
       "The Governor"
     ],
     "correctAnswer": 1,
     "category": "government_and_law",
     "isValuesQuestion": false,
-    "explanation": "The Queen of Australia is the Head of State.",
+    "explanation": "The King of Australia is the Head of State.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 2
   },
   {
     "id": 567,
-    "question": "Why are the Queen's powers delegated to the Governor-General in Australia?",
+    "question": "Why are the King's powers delegated to the Governor-General in Australia?",
     "options": [
-      "Because the Queen is retired",
+      "Because the King is retired",
       "Because Australia is too remote",
-      "Because the Queen does not live in Australia"
+      "Because the King does not live in Australia"
     ],
     "correctAnswer": 2,
     "category": "government_and_law",
     "isValuesQuestion": false,
-    "explanation": "Since the Queen does not live in Australia, her powers are delegated to the Governor-General.",
+    "explanation": "Since the King does not live in Australia, her powers are delegated to the Governor-General.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 1
   },
@@ -5471,21 +5171,6 @@
     "category": "government_and_law",
     "isValuesQuestion": false,
     "explanation": "Australia's system reflects British and North American traditions combined in a uniquely Australian way.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
-  },
-  {
-    "id": 569,
-    "question": "In the Australian system, who is the leader of the Australian Government?",
-    "options": [
-      "The Queen of Australia",
-      "The Governor-General",
-      "The Prime Minister"
-    ],
-    "correctAnswer": 2,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "The Prime Minister is the leader of the Australian Government.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 0
   },
@@ -5525,7 +5210,7 @@
     "options": [
       "Being a member of the British royal family",
       "Signing all Bills passed by the Australian Parliament into law",
-      "Being appointed by the Queen of Australia to represent her in certain official ceremonies"
+      "Being appointed by the King of Australia to represent him in certain official ceremonies"
     ],
     "correctAnswer": 1,
     "category": "government_and_law",
@@ -5605,7 +5290,7 @@
     "correctAnswer": 2,
     "category": "government_and_law",
     "isValuesQuestion": false,
-    "explanation": "The Governor-General represents the Head of State (the Queen) in Australia.",
+    "explanation": "The Governor-General represents the Head of State (the King) in Australia.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 0
   },
@@ -5630,7 +5315,7 @@
     "options": [
       "The Governor-General",
       "The Prime Minister",
-      "The Queen of Australia"
+      "The King of Australia"
     ],
     "correctAnswer": 1,
     "category": "government_and_law",
@@ -5655,21 +5340,6 @@
     "recallCount": 0
   },
   {
-    "id": 581,
-    "question": "Who is the leader of a territory government?",
-    "options": [
-      "The Governor",
-      "The Chief Minister",
-      "The Premier"
-    ],
-    "correctAnswer": 1,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "The Chief Minister is the leader of a territory government.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
-  },
-  {
     "id": 582,
     "question": "What is a Government Minister?",
     "options": [
@@ -5688,7 +5358,7 @@
     "id": 583,
     "question": "How are Government Ministers chosen?",
     "options": [
-      "By the Queen of Australia",
+      "By the King of Australia",
       "By the people of Australia",
       "By a government leader"
     ],
@@ -5880,21 +5550,6 @@
     "recallCount": 0
   },
   {
-    "id": 596,
-    "question": "Which of the following is also an official name for the Australian government?",
-    "options": [
-      "Federal Government",
-      "Constitutional Government",
-      "Federation Government"
-    ],
-    "correctAnswer": 0,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "The Australian government is also officially known as the Federal Government.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
-  },
-  {
     "id": 597,
     "question": "How many Houses does the Australian Parliament have?",
     "options": [
@@ -5990,7 +5645,7 @@
     "options": [
       "The Upper House",
       "The Lower House",
-      "The Queen's House"
+      "The King's House"
     ],
     "correctAnswer": 1,
     "category": "government_and_law",
@@ -6048,14 +5703,14 @@
     "id": 607,
     "question": "How many members are elected to the House of Representatives?",
     "options": [
-      "Over 100",
-      "Over 150",
-      "Over 50"
+      "150",
+      "76",
+      "100"
     ],
-    "correctAnswer": 1,
+    "correctAnswer": 0,
     "category": "government_and_law",
     "isValuesQuestion": false,
-    "explanation": "Over 150 members are elected to the House of Representatives.",
+    "explanation": "There are 150 members of the House of Representatives, each elected to represent one of Australia's 150 electorates.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 0
   },
@@ -6181,6 +5836,21 @@
   },
   {
     "id": 616,
+    "question": "How many senators does each territory nominate to the Australian Parliament?",
+    "options": [
+      "4",
+      "2",
+      "12"
+    ],
+    "correctAnswer": 1,
+    "category": "government_and_law",
+    "isValuesQuestion": false,
+    "explanation": "Each territory, including the Northern Territory, nominates 2 senators to the Australian Parliament. In contrast, each state nominates 12 senators.",
+    "source": "Our Common Bond - Government and the Law",
+    "recallCount": 0
+  },
+  {
+    "id": 617,
     "question": "What is the name of the representatives in the Senate?",
     "options": [
       "Member of Parliament",
@@ -6195,7 +5865,7 @@
     "recallCount": 0
   },
   {
-    "id": 617,
+    "id": 618,
     "question": "How do Senators come up with new laws or changes to existing laws?",
     "options": [
       "They consider, debate and vote",
@@ -6210,7 +5880,7 @@
     "recallCount": 0
   },
   {
-    "id": 618,
+    "id": 619,
     "question": "What do members of the Senate discuss?",
     "options": [
       "Local community services",
@@ -6225,7 +5895,7 @@
     "recallCount": 0
   },
   {
-    "id": 619,
+    "id": 620,
     "question": "Which of these statements about Australian states is correct?",
     "options": [
       "Each state has its own army",
@@ -6240,7 +5910,7 @@
     "recallCount": 0
   },
   {
-    "id": 620,
+    "id": 621,
     "question": "Where are state and territory governments based?",
     "options": [
       "In Canberra",
@@ -6251,21 +5921,6 @@
     "category": "government_and_law",
     "isValuesQuestion": false,
     "explanation": "State and territory governments are based in their respective capital cities.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
-  },
-  {
-    "id": 621,
-    "question": "What is the name of the leader of a state government?",
-    "options": [
-      "Governor",
-      "Premier",
-      "Chief Minister"
-    ],
-    "correctAnswer": 1,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "The leader of a state government is called the Premier.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 0
   },
@@ -6301,7 +5956,7 @@
   },
   {
     "id": 624,
-    "question": "Who represents the Queen of Australia in each state?",
+    "question": "Who represents the King of Australia in each state?",
     "options": [
       "A Premier",
       "A Governor",
@@ -6310,13 +5965,13 @@
     "correctAnswer": 1,
     "category": "government_and_law",
     "isValuesQuestion": false,
-    "explanation": "A Governor represents the Queen in each Australian state.",
+    "explanation": "A Governor represents the King in each Australian state.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 0
   },
   {
     "id": 625,
-    "question": "Who represents the Queen of Australia in the Northern Territory?",
+    "question": "Who represents the King of Australia in the Northern Territory?",
     "options": [
       "A Governor",
       "A Chief Minister",
@@ -6325,7 +5980,7 @@
     "correctAnswer": 2,
     "category": "government_and_law",
     "isValuesQuestion": false,
-    "explanation": "An Administrator represents the Queen in the Northern Territory.",
+    "explanation": "An Administrator represents the King in the Northern Territory.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 0
   },
@@ -6620,7 +6275,7 @@
     "options": [
       "The leader of the party or coalition of parties with the majority of members in the House of Representatives",
       "The Prime Minister with the majority of the votes",
-      "The Queen of Australia appoints the leader of the government"
+      "The King of Australia appoints the leader of the government"
     ],
     "correctAnswer": 0,
     "category": "government_and_law",
@@ -6665,7 +6320,7 @@
     "options": [
       "The Prime Minister",
       "The Governor-General",
-      "The Queen of Australia"
+      "The King of Australia"
     ],
     "correctAnswer": 0,
     "category": "government_and_law",
@@ -6686,21 +6341,6 @@
     "category": "government_and_law",
     "isValuesQuestion": false,
     "explanation": "The Governor-General approves the appointment of the Prime Minister and ministers.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
-  },
-  {
-    "id": 650,
-    "question": "What are government ministers responsible for?",
-    "options": [
-      "Interpreting and applying the law",
-      "An area of government",
-      "Signing all Bills passed by the Australian Parliament into law"
-    ],
-    "correctAnswer": 1,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "Government ministers are each responsible for a specific area of government (portfolio).",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 0
   },
@@ -6750,21 +6390,6 @@
     "recallCount": 0
   },
   {
-    "id": 654,
-    "question": "In Australia, who has the power to make or change laws to benefit the nation?",
-    "options": [
-      "The High Court of Australia",
-      "The Australian Parliament",
-      "The Queen of Australia"
-    ],
-    "correctAnswer": 1,
-    "category": "government_and_law",
-    "isValuesQuestion": false,
-    "explanation": "The Australian Parliament has the power to make or change laws for the benefit of the nation.",
-    "source": "Our Common Bond - Government and the Law",
-    "recallCount": 0
-  },
-  {
     "id": 655,
     "question": "In Australian politics, what is a Bill?",
     "options": [
@@ -6781,16 +6406,16 @@
   },
   {
     "id": 656,
-    "question": "How many steps does a Bill have to go through to become a law?",
+    "question": "What is the final step for a Bill to become a law in Australia?",
     "options": [
-      "3",
-      "5",
-      "4"
+      "It receives Royal Assent from the Governor-General",
+      "It is approved in a referendum",
+      "It is signed by the Prime Minister"
     ],
-    "correctAnswer": 2,
+    "correctAnswer": 0,
     "category": "government_and_law",
     "isValuesQuestion": false,
-    "explanation": "A Bill goes through 4 steps to become a law: proposal, debate in both Houses, and Royal Assent.",
+    "explanation": "After a Bill has been passed by both Houses of the Australian Parliament, it receives Royal Assent from the Governor-General and becomes law.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 0
   },
@@ -6845,7 +6470,7 @@
     "options": [
       "If the majority of members in each House of Parliament agree to the Bill",
       "If the Prime Minister agrees to the Bill",
-      "If the Queen of Australia gives her Royal Assent"
+      "If the King of Australia gives his Royal Assent"
     ],
     "correctAnswer": 0,
     "category": "government_and_law",
@@ -6858,7 +6483,7 @@
     "id": 661,
     "question": "What happens to a Bill once the majority of members in each House of Parliament agree to it?",
     "options": [
-      "It goes to the Queen of Australia",
+      "It goes to the King of Australia",
       "It becomes a law",
       "It goes to the Governor-General"
     ],
@@ -6873,7 +6498,7 @@
     "id": 662,
     "question": "When does a Bill become a law?",
     "options": [
-      "When the Queen of Australia signs it",
+      "When the King of Australia signs it",
       "When the Governor-General signs it",
       "When the majority of members in each House of Parliament agree to the Bill"
     ],
@@ -6889,8 +6514,8 @@
     "question": "In Australian politics, what is called 'Royal Assent'?",
     "options": [
       "When the Governor-General signs a Bill so that it becomes law",
-      "When Her Majesty Queen Elizabeth II makes an official visit to Australia",
-      "When the Queen of Australia appoints the Governor-General"
+      "When His Majesty King Charles III makes an official visit to Australia",
+      "When the King of Australia appoints the Governor-General"
     ],
     "correctAnswer": 0,
     "category": "government_and_law",
@@ -7276,11 +6901,11 @@
   },
   {
     "id": 689,
-    "question": "Sexual assault is a serious crime in Australia.",
+    "question": "How is sexual assault treated under Australian law?",
     "options": [
-      "True",
-      "False",
-      "Only in some states"
+      "It is a serious crime in all states and territories",
+      "It is an offence only in some states",
+      "It is a minor offence"
     ],
     "correctAnswer": 0,
     "category": "government_and_law",
@@ -7783,5 +7408,35 @@
     "explanation": "Australian citizens can apply for an Australian passport, vote in federal and state elections, stand for parliament, and seek consular assistance overseas.",
     "source": "Our Common Bond - Government and the Law",
     "recallCount": 1
+  },
+  {
+    "id": 9025,
+    "question": "How often must federal elections be held in Australia?",
+    "options": [
+      "At least every 3 years",
+      "At least every 5 years",
+      "At least every 4 years"
+    ],
+    "correctAnswer": 0,
+    "category": "government_and_law",
+    "isValuesQuestion": false,
+    "explanation": "Federal elections must be held at least every 3 years in Australia, allowing citizens to vote for their representatives in the House of Representatives and Senate.",
+    "source": "Our Common Bond - Government and the Law",
+    "recallCount": 0
+  },
+  {
+    "id": 9026,
+    "question": "In which year did the Australian Constitution come into effect?",
+    "options": [
+      "1898",
+      "1901",
+      "1911"
+    ],
+    "correctAnswer": 1,
+    "category": "government_and_law",
+    "isValuesQuestion": false,
+    "explanation": "The Australian Constitution came into effect on 1 January 1901, when the Commonwealth of Australia was formed.",
+    "source": "Our Common Bond - Government and the Law",
+    "recallCount": 0
   }
 ]

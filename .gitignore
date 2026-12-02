@@ -1,4 +1,17 @@
+# Python
 __pycache__/
 *.pyc
 .venv/
+venv/
+
+# Secrets — never commit real values. Use GitHub Actions secrets
+# (production) or a local, untracked .env file (development only).
 .env
+.env.*
+!.env.example
+
+# Logs & OS/editor noise
+*.log
+.DS_Store
+.idea/
+.vscode/
